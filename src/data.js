@@ -2,12 +2,15 @@
 export const WHATSAPP_NUMBER = import.meta.env.VITE_WHATSAPP_NUMBER || '5493764809286'
 export const FORMSPREE_ENDPOINT = import.meta.env.VITE_FORMSPREE_ENDPOINT || ''
 
+// Prefijo de rutas para archivos de /public ("/" en Vercel, "/portfolio/" en GitHub Pages)
+const BASE = import.meta.env.BASE_URL
+
 export const PROFILE = {
   name: 'Máximo Velázquez',
   email: 'maximovelazquezc@gmail.com',
   github: 'https://github.com/eemasii',
   linkedin: 'https://www.linkedin.com/in/maximovq/',
-  cv: '/cv-maximo-velazquez.pdf',
+  cv: `${BASE}cv-maximo-velazquez.pdf`,
 }
 
 export const NAV_LINKS = [
@@ -23,7 +26,7 @@ export const PROJECTS = [
     title: 'Pachamama Colorada — Ecosistema Web y Despliegue en VPS',
     role: 'Proyecto real en producción · Frontend, API, Admin y DevOps básico',
     featured: true,
-    image: '/images/pachamama.jpg',
+    image: `${BASE}images/pachamama.jpg`,
     summary:
       'Ecosistema e-commerce con arquitectura desacoplada para un comercio real: tienda pública, API REST independiente y panel de administración en producción. Incluye catálogo dinámico, gestión de stock y pedidos, emisión de tickets imprimibles y escaneo de códigos de barras.',
     highlight:
@@ -39,7 +42,7 @@ export const PROJECTS = [
   {
     title: 'MegaMoto — Sitio Web Comercial',
     role: 'Agencia de marketing · Colaboración freelance',
-    image: '/images/megamoto.jpg',
+    image: `${BASE}images/megamoto.jpg`,
     summary:
       'Desarrollo y puesta a punto de sitio web comercial orientado a exhibición de catálogo y contacto con clientes.',
     tech: ['Wix', 'Diseño Web Responsive'],
